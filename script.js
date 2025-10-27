@@ -2,6 +2,7 @@ const container = document.getElementById("container");
 const scoreDisplay = document.getElementById("score");
 const moles = document.querySelectorAll(".mole");
 const restartBtn = document.getElementById("restart-btn");
+const startBtn = document.getElementById("start-btn")
 
 let score = 0;
 let activeMole = null;
@@ -69,5 +70,6 @@ restartBtn.addEventListener("click", () => {
   startGame();
 });
 
-// Start initially
-startGame();
+startBtn.addEventListener("click", () => {
+    startGame();
+});
